@@ -1,0 +1,1776 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "\nApps sometimes keep important data in their caches. You can restore it from the Trash." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\nИногда программы хранят в кэше и нужные данные. Из Корзины их можно вернуть."
+          }
+        }
+      }
+    },
+    "\nItems that need a review will be moved to the Trash either way." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\nОбъекты, которые нужно проверить, попадут в Корзину в любом случае."
+          }
+        }
+      }
+    },
+    "\nThe current contents of the Trash will be permanently erased either way." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\nТекущее содержимое Корзины будет стёрто безвозвратно в любом случае."
+          }
+        }
+      }
+    },
+    " (%lld of %lld)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " (%lld из %lld)"
+          }
+        }
+      }
+    },
+    "%@ free" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свободно %@"
+          }
+        }
+      }
+    },
+    "%@ selected" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "выбрано %@"
+          }
+        }
+      }
+    },
+    "%@ since %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ с %@"
+          }
+        }
+      }
+    },
+    "%@ · %@ free" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %@ свободно"
+          }
+        }
+      }
+    },
+    "100 MB – 1 GB" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100 МБ – 1 ГБ"
+          }
+        }
+      }
+    },
+    "1–5 GB" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1–5 ГБ"
+          }
+        }
+      }
+    },
+    "20 GB and up" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "от 20 ГБ"
+          }
+        }
+      }
+    },
+    "5–20 GB" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5–20 ГБ"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить"
+          }
+        }
+      }
+    },
+    "Add a folder to favorites and keep track of its size (⌘D)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить папку в избранное и следить за её размером (⌘D)"
+          }
+        }
+      }
+    },
+    "Add favorite…" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В избранное…"
+          }
+        }
+      }
+    },
+    "Add folder…" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить папку…"
+          }
+        }
+      }
+    },
+    "Add to favorites" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить в избранное"
+          }
+        }
+      }
+    },
+    "Add to favorites…" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить в избранное…"
+          }
+        }
+      }
+    },
+    "Almost out of space" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Место почти закончилось"
+          }
+        }
+      }
+    },
+    "Android emulators" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эмуляторы Android"
+          }
+        }
+      }
+    },
+    "Another folder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Другая папка"
+          }
+        }
+      }
+    },
+    "Another folder…" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Другая папка…"
+          }
+        }
+      }
+    },
+    "App logs" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Логи приложений"
+          }
+        }
+      }
+    },
+    "Apps will recreate them. It is best to quit an app before cleaning up its data" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приложения создадут их заново. Лучше закрыть приложение перед очисткой"
+          }
+        }
+      }
+    },
+    "Better: go clean -modcache" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лучше: go clean -modcache"
+          }
+        }
+      }
+    },
+    "Better: ollama rm" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лучше: ollama rm"
+          }
+        }
+      }
+    },
+    "Better: pnpm store prune" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лучше: pnpm store prune"
+          }
+        }
+      }
+    },
+    "Better: xcrun simctl delete unavailable" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лучше: xcrun simctl delete unavailable"
+          }
+        }
+      }
+    },
+    "Bun cache" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэш Bun"
+          }
+        }
+      }
+    },
+    "Caches and dependencies will be downloaded again. Review the items marked with an eye first" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэши и зависимости скачаются заново. Отмеченное значком глаза сначала проверьте"
+          }
+        }
+      }
+    },
+    "Caches and logs" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэши и логи"
+          }
+        }
+      }
+    },
+    "Caches, logs and dependencies that will be recreated" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэши, логи и зависимости, которые создадутся заново"
+          }
+        }
+      }
+    },
+    "Can be freed up" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Можно освободить"
+          }
+        }
+      }
+    },
+    "Can only be deleted manually\n%@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удаляется только вручную\n%@"
+          }
+        }
+      }
+    },
+    "Can only be deleted permanently" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удаляется только безвозвратно"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмена"
+          }
+        }
+      }
+    },
+    "Cancel scan" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отменить"
+          }
+        }
+      }
+    },
+    "Cargo registry" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Реестр Cargo"
+          }
+        }
+      }
+    },
+    "Check" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверить"
+          }
+        }
+      }
+    },
+    "Check what the app keeps here" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверьте, что хранит программа"
+          }
+        }
+      }
+    },
+    "Clean up %@?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить %@?"
+          }
+        }
+      }
+    },
+    "Clean up…" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить…"
+          }
+        }
+      }
+    },
+    "Cleaning up…" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очищаю…"
+          }
+        }
+      }
+    },
+    "Cleanup" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистка"
+          }
+        }
+      }
+    },
+    "Cleanup complete" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистка завершена"
+          }
+        }
+      }
+    },
+    "Click to open a folder on the map, right-click for actions" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Клик открывает папку на карте, правый клик — действия"
+          }
+        }
+      }
+    },
+    "Compare with" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сравнить с"
+          }
+        }
+      }
+    },
+    "Compilers and dependencies, downloaded again on the next build" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Компиляторы и зависимости, скачаются при следующей сборке"
+          }
+        }
+      }
+    },
+    "Could not delete (%lld):\n" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось удалить (%lld):\n"
+          }
+        }
+      }
+    },
+    "Delete permanently" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить безвозвратно"
+          }
+        }
+      }
+    },
+    "Delete them in Device Manager" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удаляйте через Device Manager"
+          }
+        }
+      }
+    },
+    "Delete them in Finder → Manage Backups" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удаляйте через Finder → Управлять резервными копиями"
+          }
+        }
+      }
+    },
+    "Deleted: %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалено: %@"
+          }
+        }
+      }
+    },
+    "Deselect all" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Снять выбор"
+          }
+        }
+      }
+    },
+    "Development" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разработка"
+          }
+        }
+      }
+    },
+    "Disk space used" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Занято на диске"
+          }
+        }
+      }
+    },
+    "Downloaded models" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скачанные модели"
+          }
+        }
+      }
+    },
+    "Downloads" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загрузки"
+          }
+        }
+      }
+    },
+    "Entire disk" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Весь диск"
+          }
+        }
+      }
+    },
+    "Entire folder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вся папка"
+          }
+        }
+      }
+    },
+    "Everything else" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Остальное"
+          }
+        }
+      }
+    },
+    "Everything else on the disk: %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Остальное на диске: %@"
+          }
+        }
+      }
+    },
+    "Favorites" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Избранное"
+          }
+        }
+      }
+    },
+    "File" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл"
+          }
+        }
+      }
+    },
+    "Folder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папка"
+          }
+        }
+      }
+    },
+    "Folder map" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Карта папок"
+          }
+        }
+      }
+    },
+    "Folder not found. It may have been deleted, or its disk is disconnected." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папка не найдена. Возможно, она удалена или диск отключён."
+          }
+        }
+      }
+    },
+    "Folder sizes are saved with every scan. Scan this folder again later to see what has grown." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Размеры папок сохраняются при каждом сканировании. Просканируйте эту папку ещё раз позже, и здесь появится, что выросло."
+          }
+        }
+      }
+    },
+    "Folder unavailable" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папка недоступна"
+          }
+        }
+      }
+    },
+    "Folders without access: %lld. Their size is not included — give the app Full Disk Access and relaunch it." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Недоступных папок: %lld. Их размер не учтён — дайте приложению полный доступ к диску и перезапустите его."
+          }
+        }
+      }
+    },
+    "Free" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свободно"
+          }
+        }
+      }
+    },
+    "Free — %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свободно — %@"
+          }
+        }
+      }
+    },
+    "Free: %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свободно: %@"
+          }
+        }
+      }
+    },
+    "Go modules" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Модули Go"
+          }
+        }
+      }
+    },
+    "Go to cleanup" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перейти к очистке"
+          }
+        }
+      }
+    },
+    "Gradle cache" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэш Gradle"
+          }
+        }
+      }
+    },
+    "Home folder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Домашняя папка"
+          }
+        }
+      }
+    },
+    "Hugging Face models" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Модели Hugging Face"
+          }
+        }
+      }
+    },
+    "Images and volumes. Better: docker system prune" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Образы и тома. Лучше: docker system prune"
+          }
+        }
+      }
+    },
+    "Items checked: %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверено объектов: %@"
+          }
+        }
+      }
+    },
+    "LM Studio models" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Модели LM Studio"
+          }
+        }
+      }
+    },
+    "Language" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Язык"
+          }
+        }
+      }
+    },
+    "Large files" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Крупные файлы"
+          }
+        }
+      }
+    },
+    "Largest folders" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Самые тяжёлые папки"
+          }
+        }
+      }
+    },
+    "Looking for data to clean up" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поиск данных для очистки"
+          }
+        }
+      }
+    },
+    "Low on space" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Места мало"
+          }
+        }
+      }
+    },
+    "Managed by SDK Manager" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Управляется через SDK Manager"
+          }
+        }
+      }
+    },
+    "Maven repository" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Репозиторий Maven"
+          }
+        }
+      }
+    },
+    "May contain locally installed artifacts" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Может содержать локально установленные артефакты"
+          }
+        }
+      }
+    },
+    "Move selected items (%lld) to Trash?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переместить в Корзину выбранные объекты (%lld)?"
+          }
+        }
+      }
+    },
+    "Move selected items to Trash" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переместить выбранное в Корзину"
+          }
+        }
+      }
+    },
+    "Move to Trash" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переместить в Корзину"
+          }
+        }
+      }
+    },
+    "Move to Trash…" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переместить в Корзину…"
+          }
+        }
+      }
+    },
+    "Move “%@” to Trash?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переместить «%@» в Корзину?"
+          }
+        }
+      }
+    },
+    "Moved to Trash: %@. The space will be freed once the Trash is emptied." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перемещено в Корзину: %@. Место освободится после её очистки."
+          }
+        }
+      }
+    },
+    "Name or path" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Имя или путь"
+          }
+        }
+      }
+    },
+    "Needed to symbolicate crashes of released versions" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нужны для расшифровки крашей выпущенных версий"
+          }
+        }
+      }
+    },
+    "Nesting level" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уровень вложенности"
+          }
+        }
+      }
+    },
+    "No folder has grown by more than %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ни одна папка не выросла больше чем на %@"
+          }
+        }
+      }
+    },
+    "No large caches or temporary data found" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Крупных кэшей и временных данных не нашлось"
+          }
+        }
+      }
+    },
+    "No large files found" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Крупных файлов не найдено"
+          }
+        }
+      }
+    },
+    "No large folders at this level" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На этом уровне нет крупных папок"
+          }
+        }
+      }
+    },
+    "Not scanned yet" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ещё не сканировалась"
+          }
+        }
+      }
+    },
+    "Nothing to clean up" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очищать нечего"
+          }
+        }
+      }
+    },
+    "Nothing to compare with yet" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока не с чем сравнить"
+          }
+        }
+      }
+    },
+    "Ollama models" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Модели Ollama"
+          }
+        }
+      }
+    },
+    "Open" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть"
+          }
+        }
+      }
+    },
+    "Open System Settings" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть настройки"
+          }
+        }
+      }
+    },
+    "Open on map" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть на карте"
+          }
+        }
+      }
+    },
+    "Open on map\n%@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть на карте\n%@"
+          }
+        }
+      }
+    },
+    "Overview" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обзор"
+          }
+        }
+      }
+    },
+    "Plenty of space" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Места достаточно"
+          }
+        }
+      }
+    },
+    "Refresh favorites (⌘R)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить избранное (⌘R)"
+          }
+        }
+      }
+    },
+    "Relaunch now" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перезапустить"
+          }
+        }
+      }
+    },
+    "Remove from favorites" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Убрать из избранного"
+          }
+        }
+      }
+    },
+    "Review before deleting" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверьте перед удалением"
+          }
+        }
+      }
+    },
+    "Review manually" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверить вручную"
+          }
+        }
+      }
+    },
+    "Scan" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать"
+          }
+        }
+      }
+    },
+    "Scan again" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать ещё раз"
+          }
+        }
+      }
+    },
+    "Scan again (⌘R)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать заново (⌘R)"
+          }
+        }
+      }
+    },
+    "Scan another folder (⌘O)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать другую папку (⌘O)"
+          }
+        }
+      }
+    },
+    "Scan another folder…" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать другую папку…"
+          }
+        }
+      }
+    },
+    "Scan favorites" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать избранное"
+          }
+        }
+      }
+    },
+    "Scan home folder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать домашнюю папку"
+          }
+        }
+      }
+    },
+    "Scan home folder (⇧⌘R)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать домашнюю папку (⇧⌘R)"
+          }
+        }
+      }
+    },
+    "Scan the folder to see its contents." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просканируйте папку, чтобы увидеть её содержимое."
+          }
+        }
+      }
+    },
+    "Scan your entire home folder, or add only the folders you need to favorites." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просканируйте домашнюю папку целиком или добавьте в избранное только нужные."
+          }
+        }
+      }
+    },
+    "Scan your favorites to see what has changed." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просканируйте избранное, чтобы увидеть, что изменилось."
+          }
+        }
+      }
+    },
+    "Scanned" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просканировано"
+          }
+        }
+      }
+    },
+    "Scanned folder — %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просканированная папка — %@"
+          }
+        }
+      }
+    },
+    "Scanned folder: %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просканированная папка: %@"
+          }
+        }
+      }
+    },
+    "Select safe items" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать безопасное"
+          }
+        }
+      }
+    },
+    "Selected: %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрано: %@"
+          }
+        }
+      }
+    },
+    "Show all (%lld)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать все (%lld)"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать в Finder"
+          }
+        }
+      }
+    },
+    "Show less" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свернуть"
+          }
+        }
+      }
+    },
+    "Show selected items in Finder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать выбранное в Finder"
+          }
+        }
+      }
+    },
+    "Simulator cache" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэш симуляторов"
+          }
+        }
+      }
+    },
+    "Size" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Размер"
+          }
+        }
+      }
+    },
+    "Small files" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мелкие файлы"
+          }
+        }
+      }
+    },
+    "Small files and folders" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мелкие файлы и папки"
+          }
+        }
+      }
+    },
+    "Some folders could not be read last time, so the growth may be overstated." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В прошлый раз часть папок была недоступна, поэтому рост может быть завышен."
+          }
+        }
+      }
+    },
+    "Sort them out in Finder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разберите в Finder"
+          }
+        }
+      }
+    },
+    "System and everything else — %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Система и остальное — %@"
+          }
+        }
+      }
+    },
+    "The app will check the Trash, caches, logs and other known places. There is no need to scan the entire disk." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приложение проверит Корзину, кэши, логи и другие известные места. Весь диск сканировать не нужно."
+          }
+        }
+      }
+    },
+    "The folder is outside your home folder — open it in Finder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папка вне домашней директории — откройте её в Finder"
+          }
+        }
+      }
+    },
+    "The language will change after the app is relaunched. Scan results on screen will be lost." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Язык изменится после перезапуска приложения. Результаты сканирования на экране не сохранятся."
+          }
+        }
+      }
+    },
+    "The path goes through a symbolic link" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Путь проходит через символическую ссылку"
+          }
+        }
+      }
+    },
+    "There was nothing to delete" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалять было нечего"
+          }
+        }
+      }
+    },
+    "This is an important folder or data managed by another app — deletion is disabled" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Важная папка или данные, которыми управляет другая программа, — удаление отключено"
+          }
+        }
+      }
+    },
+    "This may include data you need — the choice is yours, nothing here is selected automatically" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Здесь могут быть нужные данные — решайте сами, автоматически не выбирается"
+          }
+        }
+      }
+    },
+    "This will not take long: only the Trash, caches and other known places are scanned." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверка займёт немного времени: сканируются только Корзина, кэши и другие известные места."
+          }
+        }
+      }
+    },
+    "Trash" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Корзина"
+          }
+        }
+      }
+    },
+    "Up one level" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На уровень выше"
+          }
+        }
+      }
+    },
+    "Up one level (⌘↑)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На уровень выше (⌘↑)"
+          }
+        }
+      }
+    },
+    "View contents" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Посмотреть содержимое"
+          }
+        }
+      }
+    },
+    "What can be deleted?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Что можно удалить?"
+          }
+        }
+      }
+    },
+    "What has grown" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Что выросло"
+          }
+        }
+      }
+    },
+    "What is inside" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Из чего состоит"
+          }
+        }
+      }
+    },
+    "What is taking up disk space?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Что занимает место на диске?"
+          }
+        }
+      }
+    },
+    "Xcode archives" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Архивы Xcode"
+          }
+        }
+      }
+    },
+    "Xcode will download them again when a device is connected" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode скачает заново при подключении устройства"
+          }
+        }
+      }
+    },
+    "You can also drag a folder from Finder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Можно также перетащить папку из Finder"
+          }
+        }
+      }
+    },
+    "and %lld more" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "и ещё %lld"
+          }
+        }
+      }
+    },
+    "iOS device symbols" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Символы iOS-устройств"
+          }
+        }
+      }
+    },
+    "iOS simulators" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Симуляторы iOS"
+          }
+        }
+      }
+    },
+    "iPhone and iPad backups" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Резервные копии iPhone и iPad"
+          }
+        }
+      }
+    },
+    "macOS can free up another %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS может освободить ещё %@"
+          }
+        }
+      }
+    },
+    "macOS may ask for access to Documents, Downloads and other folders." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS может спросить доступ к Документам, Загрузкам и другим папкам."
+          }
+        }
+      }
+    },
+    "new or was under %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "новая или была меньше %@"
+          }
+        }
+      }
+    },
+    "no change" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "без изменений"
+          }
+        }
+      }
+    },
+    "no change since %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "без изменений с %@"
+          }
+        }
+      }
+    },
+    "npm cache" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэш npm"
+          }
+        }
+      }
+    },
+    "of %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "из %@"
+          }
+        }
+      }
+    },
+    "pnpm store" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хранилище pnpm"
+          }
+        }
+      }
+    },
+    "total" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "всего"
+          }
+        }
+      }
+    },
+    "under 100 MB" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "до 100 МБ"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

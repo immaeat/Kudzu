@@ -1,0 +1,15 @@
+# Run `swiftformat .` before committing; `swiftformat --lint .` only checks.
+--swift-version 6.0
+--exclude .build-xcode
+
+--indent 4
+--max-width 120
+--wrap-arguments before-first
+--wrap-parameters before-first
+--wrap-collections before-first
+--guard-else same-line
+--ranges no-space
+--import-grouping testable-last
+
+--enable wrapMultilineFunctionChains
+--disable redundantSelf,docComments,noForceUnwrapInTests,wrapMultilineStatementBraces
